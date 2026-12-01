@@ -158,28 +158,6 @@ The dashboard includes several interactive features to improve the user experien
 
 ---
 
-## 📸 Dashboard Screenshots
-
-### Home Page
-![Home Page](screenshots/home.png)
-
-### Overview
-![Overview](screenshots/overview.png)
-
-### Vehicle & Revenue
-![Vehicle & Revenue](screenshots/vehicle_revenue.png)
-
-### Revenue Analysis
-![Revenue Analysis](screenshots/revenue_analysis.png)
-
-### Rider Analytics
-![Rider Analytics](screenshots/rider_analysis.png)
-
-### Operations & Others
-![Operations](screenshots/operations.png)
-
----
-
 ## 💡 Key Learnings
 
 Through this project, I gained practical experience in:
@@ -196,7 +174,7 @@ Through this project, I gained practical experience in:
 
 ## 👨‍💻 Project Information
 
-**Project Name:** Uber Ride Analytics
+**Project Name:** uber_ride_analytics
 
 **Category:** Data Analytics / Business Intelligence
 
